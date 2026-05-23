@@ -6,3 +6,4 @@ langchain-chroma
 langchain-text-splitters
 pypdf
 chromadb
+protobuf==3.20.3
